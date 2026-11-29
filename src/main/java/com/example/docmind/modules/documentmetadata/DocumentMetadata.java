@@ -1,6 +1,6 @@
-package com.example.docmind.modules.document;
+package com.example.docmind.modules.documentmetadata;
 
-import com.example.docmind.modules.document.enums.DocumentStatusEnum;
+import com.example.docmind.modules.documentmetadata.enums.DocumentMetadataStatusEnum;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -29,7 +29,7 @@ public class DocumentMetadata {
 
     @Enumerated(EnumType.STRING)
     @Column(nullable = false)
-    private DocumentStatusEnum status;
+    private DocumentMetadataStatusEnum status;
 
     @Column(length = 1000)
     private String errorMessage;
